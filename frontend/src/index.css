@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@import "@fontsource-variable/bricolage-grotesque";
+@import "@fontsource-variable/public-sans";
+
+@theme {
+  --font-sans: "Public Sans Variable", system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --color-ink: #14213d;
+  --color-muted: #56627f;
+  --color-line: #dbe1ec;
+  --color-ground: #f2f5fa;
+  --color-night: #10213f;
+  --color-brand: #1757ac;
+  --color-brand-soft: #e4eefb;
+  /* séries de graphiques : palette vérifiée pour le daltonisme */
+  --color-s1: #257de0;
+  --color-s2: #f47230;
+  --color-s3: #00b894;
+  --color-s1-soft: #cce3fd;
+  --color-rest: #b7c0d1;
+}
+
+@layer base {
+  :root { color-scheme: light; }
+  body { @apply bg-ground font-sans text-ink antialiased; }
+  h1, h2, h3 { @apply font-display; }
+  button, [role="button"], select, summary, label[for] { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-s1); outline-offset: 2px; }
+}
+
+@layer components {
+  .field { @apply w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink placeholder:text-muted/70; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2 text-sm font-semibold disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply bg-brand text-white hover:bg-night; }
+  .btn-quiet { @apply border border-line bg-white text-ink hover:bg-ground; }
+  .prose-answer { @apply max-w-[75ch] space-y-3 text-[15px] leading-relaxed; }
+  .prose-answer ul { @apply list-disc space-y-1 pl-5; }
+  .prose-answer ol { @apply list-decimal space-y-1 pl-5; }
+  .prose-answer h1, .prose-answer h2, .prose-answer h3 { @apply text-base font-semibold; }
+  .prose-answer table { @apply w-full text-sm; }
+  .prose-answer th, .prose-answer td { @apply border-b border-line px-2 py-1 text-left; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

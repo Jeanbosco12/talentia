@@ -1,0 +1,49 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: talentia
+      POSTGRES_USER: talentia
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-talentia}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U talentia"]
+      interval: 5s
+      retries: 10
+
+  # Exécution ponctuelle : docker compose --profile pipeline run --rm pipeline
+  pipeline:
+    build: .
+    profiles: ["pipeline"]
+    command: ["talentia", "run-all", "--source", "${DATA_SOURCE:-synthetic}"]
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg2://talentia:${POSTGRES_PASSWORD:-talentia}@db:5432/talentia
+    volumes:
+      - ./data:/app/data
+      - ./artifacts:/app/artifacts
+      - ./reports:/app/reports
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # Dashboard (/) et API (/docs) sur http://localhost:8000
+  app:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg2://talentia:${POSTGRES_PASSWORD:-talentia}@db:5432/talentia
+    volumes:
+      - ./artifacts:/app/artifacts:ro
+      - ./reports:/app/reports:ro
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:

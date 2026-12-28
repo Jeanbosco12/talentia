@@ -1,0 +1,1669 @@
+[
+ {
+  "id": "python",
+  "label": "Python",
+  "category": "langage",
+  "aliases": [
+   "python3",
+   "langage python"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "sql",
+  "label": "SQL",
+  "category": "base_de_donnees",
+  "aliases": [
+   "langage sql",
+   "requetes sql",
+   "t-sql",
+   "tsql",
+   "pl/sql",
+   "plsql"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "r_lang",
+  "label": "R",
+  "category": "langage",
+  "aliases": [
+   "langage r",
+   "rstudio",
+   "r studio",
+   "logiciel r"
+  ],
+  "match_label": false
+ },
+ {
+  "id": "java",
+  "label": "Java",
+  "category": "langage",
+  "aliases": [
+   "java ee",
+   "jee",
+   "j2ee"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "javascript",
+  "label": "JavaScript",
+  "category": "langage",
+  "aliases": [
+   "js",
+   "ecmascript",
+   "java script"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "typescript",
+  "label": "TypeScript",
+  "category": "langage",
+  "aliases": [
+   "ts"
+  ],
+  "match_label": true,
+  "implies": [
+   "javascript"
+  ]
+ },
+ {
+  "id": "csharp",
+  "label": "C#",
+  "category": "langage",
+  "aliases": [
+   "c sharp",
+   "csharp"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "cplusplus",
+  "label": "C++",
+  "category": "langage",
+  "aliases": [
+   "cpp"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "golang",
+  "label": "Go",
+  "category": "langage",
+  "aliases": [
+   "golang",
+   "langage go"
+  ],
+  "match_label": false
+ },
+ {
+  "id": "scala",
+  "label": "Scala",
+  "category": "langage",
+  "aliases": [],
+  "match_label": true
+ },
+ {
+  "id": "php",
+  "label": "PHP",
+  "category": "langage",
+  "aliases": [
+   "php8",
+   "php 8"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "bash",
+  "label": "Bash",
+  "category": "langage",
+  "aliases": [
+   "shell",
+   "scripting shell",
+   "shell unix"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "vba",
+  "label": "VBA",
+  "category": "bureautique",
+  "aliases": [
+   "macros excel",
+   "visual basic"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "pandas",
+  "label": "Pandas",
+  "category": "data_bi",
+  "aliases": [],
+  "match_label": true,
+  "implies": [
+   "python"
+  ]
+ },
+ {
+  "id": "numpy",
+  "label": "NumPy",
+  "category": "data_bi",
+  "aliases": [],
+  "match_label": true,
+  "implies": [
+   "python"
+  ]
+ },
+ {
+  "id": "matplotlib",
+  "label": "Matplotlib",
+  "category": "data_bi",
+  "aliases": [
+   "seaborn",
+   "plotly"
+  ],
+  "match_label": true,
+  "implies": [
+   "python"
+  ]
+ },
+ {
+  "id": "excel",
+  "label": "Excel",
+  "category": "bureautique",
+  "aliases": [
+   "ms excel",
+   "microsoft excel",
+   "tableur",
+   "tableaux croises dynamiques",
+   "tcd"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "power_bi",
+  "label": "Power BI",
+  "category": "data_bi",
+  "aliases": [
+   "powerbi",
+   "power-bi",
+   "dax"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "tableau",
+  "label": "Tableau",
+  "category": "data_bi",
+  "aliases": [
+   "tableau software",
+   "tableau desktop"
+  ],
+  "match_label": false
+ },
+ {
+  "id": "looker",
+  "label": "Looker",
+  "category": "data_bi",
+  "aliases": [
+   "looker studio",
+   "google data studio"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "qlik",
+  "label": "Qlik",
+  "category": "data_bi",
+  "aliases": [
+   "qlikview",
+   "qlik sense"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "sas",
+  "label": "SAS",
+  "category": "data_bi",
+  "aliases": [
+   "sas base",
+   "sas guide"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "statistiques",
+  "label": "Statistiques",
+  "category": "data_bi",
+  "aliases": [
+   "statistique",
+   "analyse statistique",
+   "statistiques descriptives",
+   "tests statistiques"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "data_viz",
+  "label": "Data visualisation",
+  "category": "data_bi",
+  "aliases": [
+   "dataviz",
+   "data visualization",
+   "visualisation de donnees"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "etl",
+  "label": "ETL",
+  "category": "data_bi",
+  "aliases": [
+   "pipelines etl",
+   "elt",
+   "talend",
+   "informatica"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "dbt",
+  "label": "dbt",
+  "category": "data_bi",
+  "aliases": [
+   "data build tool"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "airflow",
+  "label": "Airflow",
+  "category": "data_bi",
+  "aliases": [
+   "apache airflow"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "spark",
+  "label": "Spark",
+  "category": "data_bi",
+  "aliases": [
+   "apache spark",
+   "pyspark",
+   "spark sql"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "hadoop",
+  "label": "Hadoop",
+  "category": "data_bi",
+  "aliases": [
+   "hdfs",
+   "hive",
+   "mapreduce"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "kafka",
+  "label": "Kafka",
+  "category": "data_bi",
+  "aliases": [
+   "apache kafka"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "data_modeling",
+  "label": "Modélisation de données",
+  "category": "data_bi",
+  "aliases": [
+   "modelisation de donnees",
+   "data modeling",
+   "modelisation dimensionnelle",
+   "schema en etoile"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "data_quality",
+  "label": "Qualité des données",
+  "category": "data_bi",
+  "aliases": [
+   "qualite des donnees",
+   "data quality",
+   "gouvernance des donnees",
+   "data governance"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "machine_learning",
+  "label": "Machine Learning",
+  "category": "ml_ia",
+  "aliases": [
+   "apprentissage automatique",
+   "ml",
+   "machine-learning"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "deep_learning",
+  "label": "Deep Learning",
+  "category": "ml_ia",
+  "aliases": [
+   "apprentissage profond",
+   "reseaux de neurones",
+   "deep-learning"
+  ],
+  "match_label": true,
+  "implies": [
+   "machine_learning"
+  ]
+ },
+ {
+  "id": "scikit_learn",
+  "label": "Scikit-learn",
+  "category": "ml_ia",
+  "aliases": [
+   "scikit learn",
+   "sklearn"
+  ],
+  "match_label": true,
+  "implies": [
+   "python",
+   "machine_learning"
+  ]
+ },
+ {
+  "id": "hugging_face",
+  "label": "Hugging Face",
+  "category": "ml_ia",
+  "aliases": [
+   "huggingface",
+   "transformers hugging face"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "tensorflow",
+  "label": "TensorFlow",
+  "category": "ml_ia",
+  "aliases": [
+   "keras"
+  ],
+  "match_label": true,
+  "implies": [
+   "deep_learning"
+  ]
+ },
+ {
+  "id": "pytorch",
+  "label": "PyTorch",
+  "category": "ml_ia",
+  "aliases": [
+   "torch"
+  ],
+  "match_label": true,
+  "implies": [
+   "deep_learning"
+  ]
+ },
+ {
+  "id": "nlp",
+  "label": "NLP",
+  "category": "ml_ia",
+  "aliases": [
+   "traitement automatique du langage",
+   "tal",
+   "natural language processing",
+   "traitement du langage naturel"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "computer_vision",
+  "label": "Vision par ordinateur",
+  "category": "ml_ia",
+  "aliases": [
+   "computer vision",
+   "vision par ordinateur",
+   "opencv"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "llm",
+  "label": "LLM",
+  "category": "ml_ia",
+  "aliases": [
+   "grands modeles de langage",
+   "large language models",
+   "ia generative",
+   "genai",
+   "gen ai",
+   "intelligence artificielle generative"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "agents_ia",
+  "label": "Agents IA",
+  "category": "ml_ia",
+  "aliases": [
+   "systeme multi agent",
+   "systemes multi agents",
+   "agent ia",
+   "ai agents"
+  ],
+  "match_label": true,
+  "implies": [
+   "llm"
+  ]
+ },
+ {
+  "id": "rag",
+  "label": "RAG",
+  "category": "ml_ia",
+  "aliases": [
+   "retrieval augmented generation",
+   "retrieval-augmented generation"
+  ],
+  "match_label": true,
+  "implies": [
+   "llm"
+  ]
+ },
+ {
+  "id": "langchain",
+  "label": "LangChain",
+  "category": "ml_ia",
+  "aliases": [
+   "llamaindex"
+  ],
+  "match_label": true,
+  "implies": [
+   "llm"
+  ]
+ },
+ {
+  "id": "mlops",
+  "label": "MLOps",
+  "category": "ml_ia",
+  "aliases": [
+   "ml ops",
+   "mlflow",
+   "industrialisation des modeles"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "time_series",
+  "label": "Séries temporelles",
+  "category": "ml_ia",
+  "aliases": [
+   "series temporelles",
+   "time series",
+   "forecasting"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "xgboost",
+  "label": "XGBoost",
+  "category": "ml_ia",
+  "aliases": [
+   "lightgbm",
+   "catboost",
+   "gradient boosting"
+  ],
+  "match_label": true,
+  "implies": [
+   "machine_learning"
+  ]
+ },
+ {
+  "id": "prompt_engineering",
+  "label": "Prompt engineering",
+  "category": "ml_ia",
+  "aliases": [
+   "ingenierie de prompts",
+   "prompting"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "docker",
+  "label": "Docker",
+  "category": "cloud_devops",
+  "aliases": [
+   "conteneurisation",
+   "containers docker"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "kubernetes",
+  "label": "Kubernetes",
+  "category": "cloud_devops",
+  "aliases": [
+   "k8s",
+   "openshift"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "aws",
+  "label": "AWS",
+  "category": "cloud_devops",
+  "aliases": [
+   "amazon web services",
+   "aws s3",
+   "aws lambda",
+   "sagemaker"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "azure",
+  "label": "Azure",
+  "category": "cloud_devops",
+  "aliases": [
+   "microsoft azure",
+   "azure devops"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "gcp",
+  "label": "Google Cloud",
+  "category": "cloud_devops",
+  "aliases": [
+   "gcp",
+   "google cloud platform",
+   "bigquery"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "terraform",
+  "label": "Terraform",
+  "category": "cloud_devops",
+  "aliases": [
+   "infrastructure as code",
+   "iac"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "ansible",
+  "label": "Ansible",
+  "category": "cloud_devops",
+  "aliases": [],
+  "match_label": true
+ },
+ {
+  "id": "ci_cd",
+  "label": "CI/CD",
+  "category": "cloud_devops",
+  "aliases": [
+   "ci cd",
+   "integration continue",
+   "gitlab ci",
+   "github actions",
+   "jenkins"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "linux",
+  "label": "Linux",
+  "category": "cloud_devops",
+  "aliases": [
+   "unix",
+   "debian",
+   "red hat",
+   "ubuntu"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "git",
+  "label": "Git",
+  "category": "cloud_devops",
+  "aliases": [
+   "github",
+   "gitlab",
+   "versioning git"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "monitoring",
+  "label": "Supervision des systèmes",
+  "category": "cloud_devops",
+  "aliases": [
+   "monitoring",
+   "prometheus",
+   "grafana",
+   "zabbix",
+   "supervision reseau",
+   "supervision informatique",
+   "supervision des infrastructures"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "reseaux",
+  "label": "Réseaux",
+  "category": "cloud_devops",
+  "aliases": [
+   "reseaux informatiques",
+   "tcp/ip",
+   "tcp ip",
+   "lan",
+   "vpn"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "react",
+  "label": "React",
+  "category": "web",
+  "aliases": [
+   "reactjs",
+   "react.js",
+   "react js"
+  ],
+  "match_label": true,
+  "implies": [
+   "javascript"
+  ]
+ },
+ {
+  "id": "angular",
+  "label": "Angular",
+  "category": "web",
+  "aliases": [
+   "angularjs"
+  ],
+  "match_label": true,
+  "implies": [
+   "typescript"
+  ]
+ },
+ {
+  "id": "vue",
+  "label": "Vue.js",
+  "category": "web",
+  "aliases": [
+   "vuejs",
+   "vue js"
+  ],
+  "match_label": true,
+  "implies": [
+   "javascript"
+  ]
+ },
+ {
+  "id": "nodejs",
+  "label": "Node.js",
+  "category": "web",
+  "aliases": [
+   "node js",
+   "node",
+   "express js"
+  ],
+  "match_label": true,
+  "implies": [
+   "javascript"
+  ]
+ },
+ {
+  "id": "nextjs",
+  "label": "Next.js",
+  "category": "web",
+  "aliases": [
+   "nextjs",
+   "next js"
+  ],
+  "match_label": true,
+  "implies": [
+   "react"
+  ]
+ },
+ {
+  "id": "nestjs",
+  "label": "NestJS",
+  "category": "web",
+  "aliases": [
+   "nest js"
+  ],
+  "match_label": true,
+  "implies": [
+   "nodejs",
+   "typescript"
+  ]
+ },
+ {
+  "id": "graphql",
+  "label": "GraphQL",
+  "category": "web",
+  "aliases": [
+   "apollo graphql"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "tailwind",
+  "label": "Tailwind CSS",
+  "category": "web",
+  "aliases": [
+   "tailwind",
+   "tailwindcss"
+  ],
+  "match_label": true,
+  "implies": [
+   "html_css"
+  ]
+ },
+ {
+  "id": "websocket",
+  "label": "WebSocket",
+  "category": "web",
+  "aliases": [
+   "websockets",
+   "socket io"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "microservices",
+  "label": "Microservices",
+  "category": "web",
+  "aliases": [
+   "micro services",
+   "architecture microservices"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "swagger",
+  "label": "Swagger / OpenAPI",
+  "category": "web",
+  "aliases": [
+   "swagger",
+   "openapi",
+   "postman"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "html_css",
+  "label": "HTML/CSS",
+  "category": "web",
+  "aliases": [
+   "html",
+   "css",
+   "html5",
+   "css3",
+   "sass"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "django",
+  "label": "Django",
+  "category": "web",
+  "aliases": [],
+  "match_label": true,
+  "implies": [
+   "python"
+  ]
+ },
+ {
+  "id": "fastapi",
+  "label": "FastAPI",
+  "category": "web",
+  "aliases": [
+   "fast api"
+  ],
+  "match_label": true,
+  "implies": [
+   "python"
+  ]
+ },
+ {
+  "id": "flask",
+  "label": "Flask",
+  "category": "web",
+  "aliases": [],
+  "match_label": true,
+  "implies": [
+   "python"
+  ]
+ },
+ {
+  "id": "spring",
+  "label": "Spring",
+  "category": "web",
+  "aliases": [
+   "spring boot",
+   "springboot"
+  ],
+  "match_label": true,
+  "implies": [
+   "java"
+  ]
+ },
+ {
+  "id": "api_rest",
+  "label": "API REST",
+  "category": "web",
+  "aliases": [
+   "api rest",
+   "rest api",
+   "restful",
+   "api restful",
+   "web services"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "tests_auto",
+  "label": "Tests automatisés",
+  "category": "web",
+  "aliases": [
+   "tests unitaires",
+   "pytest",
+   "junit",
+   "tdd",
+   "tests automatises"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "postgresql",
+  "label": "PostgreSQL",
+  "category": "base_de_donnees",
+  "aliases": [
+   "postgres",
+   "postgre sql"
+  ],
+  "match_label": true,
+  "implies": [
+   "sql"
+  ]
+ },
+ {
+  "id": "mysql",
+  "label": "MySQL",
+  "category": "base_de_donnees",
+  "aliases": [
+   "mariadb"
+  ],
+  "match_label": true,
+  "implies": [
+   "sql"
+  ]
+ },
+ {
+  "id": "mongodb",
+  "label": "MongoDB",
+  "category": "base_de_donnees",
+  "aliases": [
+   "mongo"
+  ],
+  "match_label": true,
+  "implies": [
+   "nosql"
+  ]
+ },
+ {
+  "id": "nosql",
+  "label": "NoSQL",
+  "category": "base_de_donnees",
+  "aliases": [
+   "bases nosql",
+   "base de donnees non relationnelle"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "firebase",
+  "label": "Firebase / Supabase",
+  "category": "base_de_donnees",
+  "aliases": [
+   "firebase",
+   "supabase",
+   "firestore"
+  ],
+  "match_label": true,
+  "implies": [
+   "nosql"
+  ]
+ },
+ {
+  "id": "oracle_db",
+  "label": "Oracle",
+  "category": "base_de_donnees",
+  "aliases": [
+   "oracle database",
+   "base oracle"
+  ],
+  "match_label": true,
+  "implies": [
+   "sql"
+  ]
+ },
+ {
+  "id": "snowflake",
+  "label": "Snowflake",
+  "category": "base_de_donnees",
+  "aliases": [],
+  "match_label": true,
+  "implies": [
+   "sql"
+  ]
+ },
+ {
+  "id": "vector_db",
+  "label": "Bases vectorielles",
+  "category": "base_de_donnees",
+  "aliases": [
+   "base vectorielle",
+   "bases de donnees vectorielles",
+   "pgvector",
+   "qdrant",
+   "pinecone",
+   "faiss"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "cybersecurite",
+  "label": "Cybersécurité",
+  "category": "securite",
+  "aliases": [
+   "securite informatique",
+   "cyber securite",
+   "securite des systemes d information",
+   "ssi"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "soc_siem",
+  "label": "SOC / SIEM",
+  "category": "securite",
+  "aliases": [
+   "siem",
+   "soc",
+   "splunk",
+   "qradar"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "pentest",
+  "label": "Tests d'intrusion",
+  "category": "securite",
+  "aliases": [
+   "pentest",
+   "tests d intrusion",
+   "test d intrusion",
+   "ethical hacking"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "iso27001",
+  "label": "ISO 27001",
+  "category": "securite",
+  "aliases": [
+   "iso 27001",
+   "ebios",
+   "norme iso 27001"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "iam",
+  "label": "Gestion des identités",
+  "category": "securite",
+  "aliases": [
+   "iam",
+   "gestion des identites",
+   "active directory",
+   "annuaire ldap"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "rgpd",
+  "label": "RGPD",
+  "category": "securite",
+  "aliases": [
+   "gdpr",
+   "protection des donnees personnelles",
+   "reglement general sur la protection des donnees"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "gestion_projet",
+  "label": "Gestion de projet",
+  "category": "gestion_projet",
+  "aliases": [
+   "gestion de projets",
+   "pilotage de projet",
+   "conduite de projet",
+   "project management"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "agile_scrum",
+  "label": "Agile / Scrum",
+  "category": "gestion_projet",
+  "aliases": [
+   "agile",
+   "scrum",
+   "methodes agiles",
+   "kanban"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "automatisation",
+  "label": "Automatisation de processus",
+  "category": "gestion_projet",
+  "aliases": [
+   "n8n",
+   "zapier",
+   "automatisation des processus",
+   "rpa"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "uml_merise",
+  "label": "UML / Merise",
+  "category": "gestion_projet",
+  "aliases": [
+   "uml",
+   "merise"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "jira",
+  "label": "Jira",
+  "category": "gestion_projet",
+  "aliases": [
+   "confluence"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "recueil_besoins",
+  "label": "Recueil des besoins",
+  "category": "gestion_projet",
+  "aliases": [
+   "recueil des besoins",
+   "expression de besoins",
+   "redaction de specifications",
+   "cahier des charges"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "conduite_changement",
+  "label": "Conduite du changement",
+  "category": "gestion_projet",
+  "aliases": [
+   "accompagnement au changement",
+   "change management"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "comptabilite_generale",
+  "label": "Comptabilité générale",
+  "category": "metier_finance",
+  "aliases": [
+   "comptabilite generale",
+   "saisie comptable",
+   "tenue comptable",
+   "comptabilite"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "fiscalite",
+  "label": "Fiscalité",
+  "category": "metier_finance",
+  "aliases": [
+   "declarations fiscales",
+   "tva",
+   "liasse fiscale"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "bilan",
+  "label": "Bilan et clôture",
+  "category": "metier_finance",
+  "aliases": [
+   "bilan",
+   "cloture des comptes",
+   "clotures mensuelles",
+   "revision comptable"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "sage",
+  "label": "Sage",
+  "category": "metier_finance",
+  "aliases": [
+   "sage 100",
+   "cegid",
+   "logiciel comptable"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "sap",
+  "label": "SAP",
+  "category": "metier_finance",
+  "aliases": [
+   "sap fi",
+   "sap s/4hana",
+   "erp sap"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "controle_gestion",
+  "label": "Contrôle de gestion",
+  "category": "metier_finance",
+  "aliases": [
+   "controle de gestion",
+   "reporting financier",
+   "budget previsionnel"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "paie",
+  "label": "Paie",
+  "category": "metier_rh",
+  "aliases": [
+   "gestion de la paie",
+   "bulletins de salaire",
+   "dsn"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "soins_infirmiers",
+  "label": "Soins infirmiers",
+  "category": "metier_sante",
+  "aliases": [
+   "soins techniques",
+   "soins infirmiers",
+   "pansements",
+   "prise de sang",
+   "prelevements sanguins"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "administration_medicaments",
+  "label": "Administration des médicaments",
+  "category": "metier_sante",
+  "aliases": [
+   "distribution des medicaments",
+   "administration des traitements",
+   "circuit du medicament"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "dossier_patient",
+  "label": "Dossier de soins informatisé",
+  "category": "metier_sante",
+  "aliases": [
+   "dossier patient informatise",
+   "dossier de soins",
+   "transmissions ciblees"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "hygiene",
+  "label": "Hygiène et asepsie",
+  "category": "metier_sante",
+  "aliases": [
+   "hygiene hospitaliere",
+   "regles d hygiene",
+   "asepsie",
+   "normes haccp",
+   "haccp"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "gerontologie",
+  "label": "Gériatrie",
+  "category": "metier_sante",
+  "aliases": [
+   "geriatrie",
+   "personnes agees",
+   "ehpad"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "urgences",
+  "label": "Gestes d'urgence",
+  "category": "metier_sante",
+  "aliases": [
+   "afgsu",
+   "gestes d urgence",
+   "premiers secours"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "prospection",
+  "label": "Prospection commerciale",
+  "category": "metier_commerce",
+  "aliases": [
+   "prospection",
+   "developpement commercial",
+   "chasse de nouveaux clients",
+   "business development"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "negociation",
+  "label": "Négociation",
+  "category": "metier_commerce",
+  "aliases": [
+   "negociation commerciale",
+   "techniques de negociation"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "crm",
+  "label": "CRM",
+  "category": "metier_commerce",
+  "aliases": [
+   "salesforce",
+   "hubspot",
+   "logiciel crm",
+   "gestion de la relation client"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "relation_client",
+  "label": "Relation client",
+  "category": "metier_commerce",
+  "aliases": [
+   "service client",
+   "accueil client",
+   "satisfaction client",
+   "fidelisation"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "vente",
+  "label": "Techniques de vente",
+  "category": "metier_commerce",
+  "aliases": [
+   "techniques de vente",
+   "vente conseil",
+   "closing"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "recrutement",
+  "label": "Recrutement",
+  "category": "metier_rh",
+  "aliases": [
+   "sourcing",
+   "entretiens de recrutement",
+   "acquisition de talents",
+   "talent acquisition"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "droit_travail",
+  "label": "Droit du travail",
+  "category": "metier_rh",
+  "aliases": [
+   "droit social",
+   "legislation sociale",
+   "code du travail"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "sirh",
+  "label": "SIRH",
+  "category": "metier_rh",
+  "aliases": [
+   "logiciel rh",
+   "workday",
+   "systeme d information rh"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "formation_dev",
+  "label": "Développement des compétences",
+  "category": "metier_rh",
+  "aliases": [
+   "plan de developpement des competences",
+   "gestion de la formation",
+   "gpec"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "seo",
+  "label": "SEO",
+  "category": "marketing",
+  "aliases": [
+   "referencement naturel",
+   "sea",
+   "referencement payant"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "google_analytics",
+  "label": "Google Analytics",
+  "category": "marketing",
+  "aliases": [
+   "ga4",
+   "web analytics"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "reseaux_sociaux",
+  "label": "Réseaux sociaux",
+  "category": "marketing",
+  "aliases": [
+   "social media",
+   "community management",
+   "linkedin ads",
+   "meta ads"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "content_marketing",
+  "label": "Création de contenu",
+  "category": "marketing",
+  "aliases": [
+   "creation de contenu",
+   "redaction web",
+   "copywriting",
+   "content marketing"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "emailing",
+  "label": "Emailing",
+  "category": "marketing",
+  "aliases": [
+   "e-mailing",
+   "marketing automation",
+   "brevo",
+   "mailchimp"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "canva_figma",
+  "label": "Outils de design",
+  "category": "marketing",
+  "aliases": [
+   "canva",
+   "figma",
+   "suite adobe",
+   "photoshop"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "preparation_commandes",
+  "label": "Préparation de commandes",
+  "category": "logistique",
+  "aliases": [
+   "preparation de commandes",
+   "picking",
+   "colisage"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "caces",
+  "label": "CACES",
+  "category": "logistique",
+  "aliases": [
+   "caces 1",
+   "caces 3",
+   "caces 5",
+   "chariot elevateur"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "wms",
+  "label": "WMS",
+  "category": "logistique",
+  "aliases": [
+   "logiciel de gestion d entrepot",
+   "lecteur code barre"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "gestion_stocks",
+  "label": "Gestion des stocks",
+  "category": "logistique",
+  "aliases": [
+   "gestion de stocks",
+   "inventaire",
+   "reception de marchandises"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "cuisine",
+  "label": "Techniques culinaires",
+  "category": "restauration",
+  "aliases": [
+   "techniques culinaires",
+   "cuisine traditionnelle",
+   "mise en place",
+   "dressage"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "service_salle",
+  "label": "Service en salle",
+  "category": "restauration",
+  "aliases": [
+   "service en salle",
+   "service a table"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "pack_office",
+  "label": "Pack Office",
+  "category": "bureautique",
+  "aliases": [
+   "word",
+   "powerpoint",
+   "outlook",
+   "microsoft office",
+   "suite office",
+   "office 365"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "communication",
+  "label": "Communication",
+  "category": "savoir_etre",
+  "aliases": [
+   "aisance relationnelle",
+   "qualites relationnelles",
+   "bon relationnel",
+   "communication orale"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "esprit_equipe",
+  "label": "Travail en équipe",
+  "category": "savoir_etre",
+  "aliases": [
+   "travail en equipe",
+   "esprit d equipe",
+   "collaboratif",
+   "collaboration active"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "autonomie",
+  "label": "Autonomie",
+  "category": "savoir_etre",
+  "aliases": [
+   "autonome",
+   "prise d initiative"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "rigueur",
+  "label": "Rigueur",
+  "category": "savoir_etre",
+  "aliases": [
+   "rigoureux",
+   "rigoureuse",
+   "sens du detail",
+   "minutie"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "esprit_analyse",
+  "label": "Esprit d'analyse",
+  "category": "savoir_etre",
+  "aliases": [
+   "esprit d analyse",
+   "capacite d analyse",
+   "esprit de synthese",
+   "esprit analytique"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "adaptabilite",
+  "label": "Adaptabilité",
+  "category": "savoir_etre",
+  "aliases": [
+   "capacite d adaptation",
+   "flexibilite",
+   "polyvalence"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "resolution_problemes",
+  "label": "Résolution de problèmes",
+  "category": "savoir_etre",
+  "aliases": [
+   "resolution de problemes",
+   "problem solving"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "leadership",
+  "label": "Management d'équipe",
+  "category": "savoir_etre",
+  "aliases": [
+   "management d equipe",
+   "encadrement d equipe",
+   "leadership",
+   "manager une equipe",
+   "gestion d equipe",
+   "encadrement d une equipe"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "gestion_stress",
+  "label": "Gestion du stress",
+  "category": "savoir_etre",
+  "aliases": [
+   "resistance au stress",
+   "sang-froid",
+   "sang froid"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "anglais",
+  "label": "Anglais",
+  "category": "langue",
+  "aliases": [
+   "anglais professionnel",
+   "anglais courant",
+   "english",
+   "anglais technique"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "espagnol",
+  "label": "Espagnol",
+  "category": "langue",
+  "aliases": [
+   "spanish"
+  ],
+  "match_label": true
+ },
+ {
+  "id": "allemand",
+  "label": "Allemand",
+  "category": "langue",
+  "aliases": [
+   "german"
+  ],
+  "match_label": true
+ }
+]

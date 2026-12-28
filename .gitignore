@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.pytest_cache/
+.ruff_cache/
+
+# données et modèles (versionnés hors Git : DVC, bucket S3, etc.)
+data/raw/*
+data/processed/*
+data/external/*
+!data/**/.gitkeep
+artifacts/
+reports/experiments/
+reports/data_quality.json
+catboost_info/
+
+# le dashboard compilé (src/talentia/web) est versionné : Node n'est pas requis pour l'utiliser
+node_modules/
